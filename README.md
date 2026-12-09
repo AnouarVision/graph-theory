@@ -11,6 +11,7 @@ The project presents graph-theoretic concepts with mathematical rigor and explor
 ## Study Material
 
 - [Chapter 1: Graph Theory (PDF)](docs/graph1.pdf)
+- [Chapter 2: Graph Theory (PDF)](docs/graph2.pdf)
 
 ## Topics
 
