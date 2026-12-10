@@ -53,3 +53,7 @@ Future developments may include algorithm implementations and applications in:
 ## Project Status
 
 This repository is an ongoing academic project, progressively updated throughout my university studies.
+
+## Contributions and Corrections
+
+Suggestions for additional or improved study material are welcome. You can share ideas in [GitHub Discussions](../../discussions). If you find any errors in the notes or PDFs, please open an issue or submit a pull request with the proposed correction.
