@@ -10,25 +10,10 @@ The project presents graph-theoretic concepts with mathematical rigor and explor
 
 ## Study Material
 
-- [Chapter 1: Graph Theory (PDF)](docs/graph1.pdf)
-- [Chapter 2: Graph Theory (PDF)](docs/graph2.pdf)
-
-## Topics
-
-- Graph fundamentals
-- Walks, paths, and cycles
-- Trees
-- Directed and undirected graphs
-- Eulerian graphs
-- Hamiltonian graphs
-- Planar graphs
-- Bipartite graphs
-- Graph coloring
-- Matching theory
-- Hall's and König's theorems
-- Graph connectivity
-- Menger's theorem
-- Networks and flows
+| Chapter | Contents | Extended syllabus |
+|---|---|---|
+| [Chapter 1: Graph Theory (PDF)](docs/graph1.pdf) | Foundations of graph theory and Eulerian graphs | Multigraphs, degrees, the handshaking lemma, walks/trails/paths, connectedness, Euler's theorem, Hierholzer's algorithm, the Königsberg bridge problem |
+| [Chapter 2: Graph Theory (PDF)](docs/graph2.pdf) | Subgraph theory and Hamiltonian graphs | Eulerian trails review, subgraphs, distance and diameter, Hamiltonian graphs, sufficient and necessary conditions, worked exercises |
 
 ## Academic Notes
 
@@ -56,4 +41,8 @@ This repository is an ongoing academic project, progressively updated throughout
 
 ## Contributions and Corrections
 
-Suggestions for additional or improved study material are welcome. You can share ideas in [GitHub Discussions](../../discussions). If you find any errors in the notes or PDFs, please open an issue or submit a pull request with the proposed correction.
+Suggestions for additional or improved study material are welcome.
+
+- Use [GitHub Discussions](discussions) to propose topics, share resources or discuss improvements.
+- Open an issue if you find an error in the notes or PDFs.
+- Submit a pull request with a proposed correction and include the chapter and section affected.
