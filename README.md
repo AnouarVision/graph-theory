@@ -14,6 +14,7 @@ The project presents graph-theoretic concepts with mathematical rigor and explor
 |---|---|---|
 | [Chapter 1: Graph Theory (PDF)](docs/graph1.pdf) | Foundations of graph theory and Eulerian graphs | Multigraphs, degrees, the handshaking lemma, walks/trails/paths, connectedness, Euler's theorem, Hierholzer's algorithm, the Königsberg bridge problem |
 | [Chapter 2: Graph Theory (PDF)](docs/graph2.pdf) | Subgraph theory and Hamiltonian graphs | Eulerian trails review, subgraphs, distance and diameter, Hamiltonian graphs, sufficient and necessary conditions, worked exercises |
+| [Chapter 3: Graph Theory (PDF)](docs/graph3.pdf) | Bipartite graphs and graph traversals | Bipartite graphs, applications, graph representations, BFS and DFS, bipartite graph recognition with BFS, worked exercises |
 
 ## Academic Notes
 
